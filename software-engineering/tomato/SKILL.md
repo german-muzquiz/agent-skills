@@ -9,7 +9,7 @@ description: Follow focused playbooks for building, debugging, measuring, review
 
 The Principles section below grounds every trigger. In your reply, name each principle that shaped a decision and the specific choice it changed. Cite only principles whose leaf SKILL.md you read this session.
 
-`skill <name>` means the sibling skill at `../<name>/SKILL.md`, relative to this skill's folder. Those skills are hidden from the model's skill list, so Read that file and follow it.
+`skill <name>` means the sibling skill at `../<name>/SKILL.md`, relative to this skill's folder. Those skills are hidden from the model's skill list, so Read that file and follow it. unslop and technical-writing are regular skills, so load them the usual way.
 
 The remaining triggers live only here:
 

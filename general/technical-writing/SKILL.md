@@ -1,7 +1,6 @@
 ---
 name: technical-writing
-description: "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /skill:technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages."
-disable-model-invocation: true
+description: "Required before you write, edit, or review technical documentation or a change description, even a short one: commit messages, PR descriptions, docs, READMEs, guides, runbooks, RFCs, design docs, specs, and API references. Load it before drafting, because it holds the house standard: the Diátaxis mode (tutorial, how-to, reference, explanation), Google developer style, Simplified Technical English, and Global English rules."
 ---
 
 # Technical writing

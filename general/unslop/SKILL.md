@@ -1,7 +1,6 @@
 ---
 name: unslop
-description: Cut AI tells from any writing.
-disable-model-invocation: true
+description: "Required before you write or edit any prose a person will read, even one line: commit messages, PR descriptions, docs, READMEs, release notes, changelogs, emails, Slack or chat messages, posts, and summaries. Load it before drafting, because it holds the rules that remove AI-writing tells and your unaided draft will contain them. Also use it when the user asks to edit, tighten, humanize, or de-slop text, or says a draft sounds AI-written, robotic, wordy, or full of buzzwords."
 ---
 
 # Unslop
