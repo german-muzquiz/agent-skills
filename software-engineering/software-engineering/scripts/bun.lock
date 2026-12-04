@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "tomato-tools",
+      "name": "software-engineering-tools",
       "dependencies": {
         "commander": "14.0.0",
       },

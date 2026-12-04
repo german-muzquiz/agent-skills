@@ -11,7 +11,7 @@ const commanderPackagePath = join(
 );
 const installKeyPath = join(
   nodeModulesDirectory,
-  ".tomato-tools-install-key"
+  ".software-engineering-tools-install-key"
 );
 
 function currentInstallKey(): string {
