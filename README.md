@@ -22,5 +22,7 @@ claude plugin marketplace add ~/code/agent-skills
 claude plugin install agent-skills@personal
 ```
 
-Skills are namespaced: `/agent-skills:tomato`, `/agent-skills:tdd`. After editing a skill,
-run `claude plugin marketplace update personal` so the installed copy picks it up.
+Skills are namespaced: `/agent-skills:tomato`, `/agent-skills:tdd`. Claude Code runs a
+copy cached per commit: commit a change, then run
+`claude plugin marketplace update personal && claude plugin update agent-skills@personal`
+and restart the session.
