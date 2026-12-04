@@ -1,9 +1,9 @@
 ---
-name: tomato
+name: software-engineering
 description: Follow focused playbooks for building, debugging, measuring, reviewing, or handing off software work, with deliberate delegation and evidence from the real artifact.
 ---
 
-# Tomato
+# Software engineering
 
 ## Non-negotiables
 
@@ -79,9 +79,9 @@ No is an acceptable answer. Asked whether to do something, invited to add scope,
 
 ## Subagents
 
-Use Pi's `Agent` for any subagent you spawn directly inside a playbook step. The chat that receives /tomato runs the playbook itself. Choose `general-purpose` for implementation or review, `Explore` for read-only lookup, and `Plan` for architecture or implementation plans. Set `name` when a stable handle helps with follow-ups.
+Use Pi's `Agent` for any subagent you spawn directly inside a playbook step. The chat that loads this skill runs the playbook itself. Choose `general-purpose` for implementation or review, `Explore` for read-only lookup, and `Plan` for architecture or implementation plans. Set `name` when a stable handle helps with follow-ups.
 
-Start the prompt with `Read <absolute-path-to-tomato>/worker.md before anything else.` Then give the goal, scope, file pointers, and evidence expected. Omit `model` to use the default unless a known configured `provider/modelId` serves the task better. Set `thinking` separately to match the difficulty. Use `isolation: "worktree"` for concurrent writers that would otherwise conflict.
+Start the prompt with `Read <absolute-path-to-this-skill>/worker.md before anything else.` Then give the goal, scope, file pointers, and evidence expected. Omit `model` to use the default unless a known configured `provider/modelId` serves the task better. Set `thinking` separately to match the difficulty. Use `isolation: "worktree"` for concurrent writers that would otherwise conflict.
 
 Let independent work run in the background and continue with other work until Pi notifies you. Review the actual diff and verify the outcome before reporting it. Give a second opinion the same brief, with a different configured model when it adds value. Start follow-ups with a fresh brief; resume when the agent holds state that would be costly to recreate.
 

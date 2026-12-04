@@ -35,5 +35,5 @@ For a quick ballpark the user asked for, one run is enough. Still check question
 
 ## Other perf material
 
-- In Tomato's [Perf issue](../tomato/playbooks/perf-issue.md) playbook, vet the baseline before planning from it, then vet every reported measurement.
-- In Tomato's [Hillclimb](../tomato/playbooks/hillclimb.md) playbook, vet the harness before freezing it. Have each run print error and work counts so both checks carry through every iteration.
+- In the software-engineering skill's [Perf issue](../software-engineering/playbooks/perf-issue.md) playbook, vet the baseline before planning from it, then vet every reported measurement.
+- In the software-engineering skill's [Hillclimb](../software-engineering/playbooks/hillclimb.md) playbook, vet the harness before freezing it. Have each run print error and work counts so both checks carry through every iteration.
