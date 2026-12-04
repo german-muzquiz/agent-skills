@@ -1,0 +1,5 @@
+{
+  "name": "personal",
+  "owner": { "name": "German Muzquiz" },
+  "plugins": [{ "name": "agent-skills", "source": "./" }]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "agent-skills",
+  "description": "Personal skills: general tools plus the tomato software-engineering playbook and its hidden sub-skills.",
+  "skills": ["./general", "./software-engineering"]
+}
